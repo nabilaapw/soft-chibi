@@ -1,0 +1,4 @@
+interface:
+  display_name: "Soft Chibi"
+  short_description: "Ubah foto menjadi avatar pastel dengan garis halus"
+  default_prompt: "Gunakan $soft-chibi untuk mengubah foto terlampir menjadi avatar PNG dengan gaya versi ketiga."

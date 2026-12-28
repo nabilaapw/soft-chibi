@@ -1,0 +1,22 @@
+"""Validate the portable package without uploading any photos."""
+from pathlib import Path
+import hashlib, re, struct, sys
+root = Path(__file__).resolve().parents[1]
+def read(name):
+    return (root / name).read_text(encoding="utf-8")
+def check(ok, message):
+    if not ok:
+        sys.exit(message)
+skill = read("SKILL.md")
+header = skill.split("---", 2)
+check(len(header)==3 and header[0]=="" and "name: soft-chibi" in header[1].splitlines() and "description: " in header[1], "Invalid skill metadata")
+check("assets/style-v3.png" in skill and "$soft-chibi" in read("agents/openai.yaml"), "Missing skill link")
+check("image 1" in read("PROMPT.md") and "Image 2" in read("PROMPT.md"), "Missing image roles")
+for link in re.findall(r'\]\(([^)]+)\)', read("README.md")):
+    if not link.startswith("https://"):
+        check((root/link).is_file(), "Broken link " + link)
+data = (root / "assets/style-v3.png").read_bytes()
+check(hashlib.sha256(data).hexdigest() == "8b14dc6e84206984e32aaa90f1b533c85773ec2a25effc21ccff23a25a49d6cc", "Reference changed")
+w,h=struct.unpack(">II",data[16:24])
+check(w==h and data[25]==6, "Expected square RGBA PNG")
+print("OK: metadata, links, prompt and reference", w, h)

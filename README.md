@@ -2,6 +2,8 @@
 
 Skill untuk mengubah foto menjadi avatar pastel dengan garis halus dan latar luar transparan.
 
+[Skill utama](SKILL.md) · [Prompt siap salin](PROMPT.md) · [Contoh](EXAMPLES.md) · [Unduh ZIP](https://github.com/nabilaapw/soft-chibi/archive/refs/heads/main.zip)
+
 <img src="assets/style-v3.png" width="300" alt="Acuan versi ketiga dengan pipi merah muda dan sapuan rambut halus">
 
 ## Pasang di proyek
@@ -33,3 +35,32 @@ Untuk menjaga gaya saat mengganti foto, selalu mulai dari acuan yang sama. Model
 | Foto profil dengan bingkai bintang | Bintang disederhanakan, ikon aplikasi hilang |
 
 Untuk ketiganya, cek ketipisan garis, proporsi wajah, rona pipi dan tepi transparan pada latar terang serta gelap.
+
+## Instalasi dengan Git
+
+Dari direktori proyek, jalankan satu perintah sesuai agen. Perintah ini membutuhkan Git dan folder tujuan yang belum terisi.
+
+Untuk Codex, Gemini CLI, Antigravity atau Muse Code
+
+```sh
+git clone https://github.com/nabilaapw/soft-chibi.git .agents/skills/soft-chibi
+```
+
+Untuk Claude Code
+
+```sh
+git clone https://github.com/nabilaapw/soft-chibi.git .claude/skills/soft-chibi
+```
+
+## Verifikasi dan pemecahan masalah
+
+Dari folder soft-chibi, jalankan `python3 scripts/check.py` dengan Python 3. Pemeriksaan lokal memvalidasi metadata dasar, tautan internal, prompt dan berkas PNG acuan. Tidak ada foto yang dikirim saat pemeriksaan. Untuk menilai hasil visual, gunakan [contoh pengujian](EXAMPLES.md).
+
+- **Skill tidak muncul** — periksa apakah ada folder ganda setelah ekstraksi dan buka ulang sesi.
+- **Hanya mendapat teks** — sambungkan alat pembuat gambar atau gunakan prompt di editor yang mendukung dua gambar.
+- **Aksesori contoh ikut muncul** — tekankan bahwa foto pertama menentukan isi dan gambar kedua hanya mengatur gaya.
+- **Tepi putih** — minta ekspor PNG dengan kanal alfa dan cek di atas latar gelap.
+
+## Privasi dan kontribusi
+
+Foto yang dilampirkan ke agen diproses sesuai pengaturan layanan tersebut. Hindari menaruh foto pribadi di repo, issue atau pull request. Saat melaporkan masalah, sertakan nama agen, model, instruksi dan gejalanya. Jika mengubah gaya, jelaskan alasannya dan periksa kembali contoh uji sebelum mengajukan perubahan.
