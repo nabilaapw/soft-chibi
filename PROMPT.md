@@ -1,7 +1,9 @@
+Create and deliver the actual avatar now. Use the available image editor or image generator directly. Do not return a prompt.
+
 Draw the subject with their visible features, expression, gaze, clothes and accessories from image 1 as a single soft chibi portrait. Image 1 controls identity and content. Image 2 controls only the illustration technique, proportions and visual softness. Preserve the source complexion and distinct features. Do not import the sample boy's haircut, glasses, suit, flower, bird or plants unless present in image 1 or explicitly requested.
->
+
 Square close-up avatar. Center a large rounded head, about 70–75% of canvas width for a single subject, with a small glimpse of shoulders. Keep the full silhouette inside the canvas. Round cheeks, tiny chin, minimal nose, tiny pink curved mouth matching the expression. For open eyes use broad rounded irises with a deep brown-to-warm gradient adapted to the source eye color, two small white catchlights and gently tapered upper lids. Preserve winks and closed eyes. Diffused rose blush with two tiny white dots on each cheek.
->
+
 Use delicate hand-brushed 2D shading. Define edges through color changes. Keep skin contours nearly invisible and accessory lines fine and locally tinted. Hair in soft grouped locks with restrained silky directional brush marks. Matte fabric with gentle folds. Avoid heavy ink contours, harsh shadows, plastic shine, photoreal strands and coarse grain.
->
-Frame with simplified source motifs around the edge, or a plain pale mint disk if absent. Keep the face clear. Leave a narrow transparent margin around all artwork. Export a square RGBA PNG with real transparency outside the disk. No checkerboard drawing, UI, watermark or added lettering.Ignore screenshot controls and labels. If you cannot create images, return a ready-to-use image editing prompt tailored to the first photo.
+
+Frame with simplified source motifs around the edge, or a plain pale mint disk if absent. Keep the face clear. Leave a narrow transparent margin around all artwork. Export a square RGBA PNG with real transparency outside the disk. No checkerboard drawing, UI, watermark or added lettering. Ignore screenshot controls and labels. If no image tool is available, draw a custom standalone SVG from the visible details of the photo. Use soft gradients and curved paths, preserve the pose and accessories, and render as an artifact or attach the SVG or PNG. If limited to text, output the complete SVG markup. No remote assets or scripts.

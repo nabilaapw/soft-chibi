@@ -2,9 +2,15 @@
 
 Skill untuk mengubah foto menjadi avatar pastel dengan garis halus dan latar luar transparan.
 
-[Skill utama](SKILL.md) · [Prompt siap salin](PROMPT.md) · [Contoh](EXAMPLES.md) · [Unduh ZIP](https://github.com/nabilaapw/soft-chibi/archive/refs/heads/main.zip)
+[Skill utama](SKILL.md) · [Prompt siap salin](PROMPT.md) · [Contoh](EXAMPLES.md) · [Unduh ZIP](https://github.com/proudigy/soft-chibi/archive/refs/heads/main.zip)
 
 <img src="assets/style-v3.png" width="300" alt="Acuan versi ketiga dengan pipi merah muda dan sapuan rambut halus">
+
+## Claude langsung dari chat
+
+Unggah ZIP berisi folder soft-chibi lewat menu Skills di Claude. Jika pernah memasang versi lama, perbarui atau ganti salinannya dan pastikan hanya versi terbaru yang aktif. Aktifkan eksekusi kode dan pembuatan file jika tersedia. Buka chat baru, lampirkan foto lalu kirim `/soft-chibi`.
+
+Skill memprioritaskan editor atau generator gambar yang tersedia. Tanpa generator, agen menggambar ulang sebagai SVG. Skrip ekspor mengubah gambar vektor itu ke PNG 1024 × 1024 dengan CairoSVG, rsvg-convert, Inkscape atau ImageMagick jika tersedia. Skrip tidak mengubah foto sendiri. Tekstur vektor dapat berbeda dari contoh. Agen teks saja dapat mengirim kode SVG bila bisa melihat foto.
 
 ## Pasang di proyek
 
@@ -22,7 +28,7 @@ Buka sesi baru, lampirkan foto, lalu minta “Gunakan soft-chibi untuk membuat a
 
 ## ChatGPT, Claude, Gemini dan agen lain lewat chat
 
-Lampirkan foto sebagai gambar pertama, lalu [acuan versi ketiga](assets/style-v3.png) sebagai gambar kedua. Tempel isi [PROMPT.md](PROMPT.md) ke chat. Cara ini tidak memerlukan pemasangan skill. Gunakan layanan yang bisa membaca dua gambar dan membuat ilustrasi. Jika agen hanya menghasilkan teks, gunakan prompt hasilnya bersama kedua gambar di editor gambar.
+Lampirkan foto sebagai gambar pertama, lalu [acuan versi ketiga](assets/style-v3.png) sebagai gambar kedua. Tempel isi [PROMPT.md](PROMPT.md) ke chat. Cara ini tidak memerlukan pemasangan skill. Gunakan layanan yang bisa membaca dua gambar dan membuat ilustrasi. Jika agen mengirim kode SVG, simpan isi blok sebagai avatar.svg dan buka di browser.
 
 Untuk menjaga gaya saat mengganti foto, selalu mulai dari acuan yang sama. Model yang berbeda bisa menghasilkan detail berbeda. Jalur di atas mengikuti format pemasangan agen dan belum diuji langsung di semua aplikasi.
 
@@ -43,13 +49,13 @@ Dari direktori proyek, jalankan satu perintah sesuai agen. Perintah ini membutuh
 Untuk Codex, Gemini CLI, Antigravity atau Muse Code
 
 ```sh
-git clone https://github.com/nabilaapw/soft-chibi.git .agents/skills/soft-chibi
+git clone https://github.com/proudigy/soft-chibi.git .agents/skills/soft-chibi
 ```
 
 Untuk Claude Code
 
 ```sh
-git clone https://github.com/nabilaapw/soft-chibi.git .claude/skills/soft-chibi
+git clone https://github.com/proudigy/soft-chibi.git .claude/skills/soft-chibi
 ```
 
 ## Verifikasi dan pemecahan masalah
@@ -57,7 +63,7 @@ git clone https://github.com/nabilaapw/soft-chibi.git .claude/skills/soft-chibi
 Dari folder soft-chibi, jalankan `python3 scripts/check.py` dengan Python 3. Pemeriksaan lokal memvalidasi metadata dasar, tautan internal, prompt dan berkas PNG acuan. Tidak ada foto yang dikirim saat pemeriksaan. Untuk menilai hasil visual, gunakan [contoh pengujian](EXAMPLES.md).
 
 - **Skill tidak muncul** — periksa apakah ada folder ganda setelah ekstraksi dan buka ulang sesi.
-- **Hanya mendapat teks** — sambungkan alat pembuat gambar atau gunakan prompt di editor yang mendukung dua gambar.
+- **Hanya mendapat teks** — pastikan versi baru aktif dan periksa akses pembuatan file atau Artifact.
 - **Aksesori contoh ikut muncul** — tekankan bahwa foto pertama menentukan isi dan gambar kedua hanya mengatur gaya.
 - **Tepi putih** — minta ekspor PNG dengan kanal alfa dan cek di atas latar gelap.
 

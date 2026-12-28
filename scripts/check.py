@@ -20,3 +20,6 @@ check(hashlib.sha256(data).hexdigest() == "8b14dc6e84206984e32aaa90f1b533c85773e
 w,h=struct.unpack(">II",data[16:24])
 check(w==h and data[25]==6, "Expected square RGBA PNG")
 print("OK: metadata, links, prompt and reference", w, h)
+check("scripts/export_png.py" in skill and "avatar.svg" in skill, "Missing direct SVG fallback")
+check("berikan prompt yang sudah diisi" not in skill, "Prompt-only fallback")
+compile(read("scripts/export_png.py"),"export_png.py","exec")

@@ -1,6 +1,6 @@
 ---
 name: soft-chibi
-description: Ubah foto menjadi avatar chibi pastel bergaya versi ketiga dengan garis tipis, pipi merona, dan bingkai lingkaran transparan. Gunakan saat pengguna meminta soft-chibi, chibi v3, atau foto profil chibi lembut dari foto.
+description: Langsung buat dan kirim gambar dari foto dengan /soft-chibi. Ubah foto menjadi avatar chibi pastel bergaya versi ketiga dengan garis tipis, pipi merona, dan bingkai lingkaran transparan. Gunakan saat pengguna meminta soft-chibi, chibi v3, atau foto profil chibi lembut dari foto.
 ---
 
 # Soft Chibi
@@ -11,7 +11,16 @@ Buat satu ilustrasi PNG per foto kecuali pengguna meminta variasi. Ikuti bahasa 
 
 1. Buka foto pengguna dan `assets/style-v3.png` relatif terhadap folder SKILL.md. Untuk tangkapan layar, fokus pada potret dan dekorasi di dalamnya. Abaikan antarmuka, nama akun dan bilah status.
 2. Catat secara internal bentuk rambut atau penutup kepala, warna kulit, ciri wajah, arah pandang, ekspresi, pakaian, aksesori, pose dan motif latar yang benar-benar terlihat. Pertahankan penutup kepala dan bagian rambut yang tertutup. Jangan menebak ciri yang tersembunyi.
-3. Pakai alat edit gambar dengan **dua input visual** dalam urutan foto pengguna lalu acuan gaya. Jika ada beberapa foto untuk dibuat terpisah, ulangi dengan acuan asli yang sama setiap kali. Jangan mengganti acuan dengan hasil terakhir. Bila alat tidak mendukung dua gambar, jelaskan keterbatasannya dan gunakan foto dengan deskripsi gaya di bawah. Bila tidak ada alat gambar, berikan prompt yang sudah diisi dan jelaskan bahwa gambar belum dibuat.
+3. Pakai alat edit gambar dengan **dua input visual** dalam urutan foto pengguna lalu acuan gaya. Jika ada beberapa foto untuk dibuat terpisah, ulangi dengan acuan asli yang sama setiap kali. Jangan mengganti acuan dengan hasil terakhir. Bila alat tidak mendukung dua gambar, jelaskan keterbatasannya dan gunakan foto dengan deskripsi gaya di bawah. Jika tidak ada editor foto, lanjutkan ke jalur berikut. Periksa alat yang tersedia di sesi, termasuk generator gambar, pembuatan file, eksekusi kode, dan Artifact. Jangan berhenti hanya karena tidak ada editor.
+
+## Hasil wajib untuk /soft-chibi
+
+Perintah tanpa argumen dengan lampiran foto berarti buat gambar sekarang. Gunakan prompt di bawah secara internal. Tampilkan prompt hanya bila diminta. Jalankan jalur pertama yang tersedia sampai ada hasil visual.
+
+1. Jika editor tersedia, lakukan edit di atas. Jika hanya ada generator gambar, panggil langsung dengan deskripsi rinci hasil pengamatan foto dan gaya. Sertakan gambar yang didukung. Jika tidak bisa memasukkan foto, sampaikan bahwa kemiripan berdasarkan pengamatan visual.
+2. Jika tidak ada generator atau alatnya gagal secara teknis, buat ilustrasi vektor baru dari pengamatan foto dalam giliran yang sama. Pada Claude dengan eksekusi kode, tulis sendiri file avatar.svg di folder keluaran yang bisa diakses pengguna. Gambar wajah dan detail dengan kurva Bézier. Gunakan SVG mandiri tanpa deklarasi XML, xmlns="http://www.w3.org/2000/svg", viewBox="0 0 1024 1024". Gambar disk pastel radius 470 di tengah, rambut belakang atau hijab, bahu, telinga, wajah, mata, pipi, mulut, rambut depan, aksesori dan tangan sesuai foto. Gunakan radialGradient dengan stop-opacity untuk pipi, linearGradient untuk iris dan kilau rambut. Gunakan atribut langsung, tanpa CSS, skrip, gambar tertanam atau URL eksternal. Sesuaikan bentuk secara individual. Contohnya, bila foto menunjukkan jas hitam dan pose V, gambar kerah putih dan dua jari terangkat di sisi yang benar. Jangan mengimpor ciri contoh ke foto lain.
+3. Untuk SVG buatanmu sendiri, jalankan `python3 scripts/export_png.py avatar.svg avatar.png` relatif ke folder skill, gunakan jalur absolut untuk kedua file keluaran bila perlu. Periksa hasil render, koreksi bila kosong atau rusak. Lampirkan PNG atau, jika ekspor gagal, lampirkan SVG asli. Jika hanya tersedia Artifact visual, render SVG langsung di Artifact. Jelaskan singkat jika memakai ilustrasi vektor karena teksturnya dapat berbeda.
+4. Jika hanya teks tersedia tetapi foto terbaca, berikan dokumen SVG lengkap yang dapat disimpan sebagai avatar.svg dalam satu blok kode. Jangan hanya memberi petunjuk menggambar. Jika foto tak terbaca, minta unggahan ulang. Patuhi pembatasan alat dan jangan mengirim foto ke layanan eksternal tambahan tanpa izin. Jangan mengaku file terlampir bila belum dibuat.
 
 ## Susun prompt
 
