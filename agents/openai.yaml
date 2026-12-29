@@ -1,4 +1,4 @@
 interface:
   display_name: "Soft Chibi AVA"
-  short_description: "Pilih satu dari empat gaya avatar lingkaran"
+  short_description: "Pilih satu dari lima gaya avatar"
   default_prompt: "Gunakan $soft-chibi untuk membuat AVA dari foto ini."

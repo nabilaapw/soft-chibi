@@ -2,7 +2,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 root = Path(__file__).resolve().parents[1]
 folders = sorted((root/'skills').glob('ava-*'))
-assert len(folders)==4
+assert len(folders)==5
 frames=set()
 for d in folders:
     text=(d/'SKILL.md').read_text()
@@ -16,4 +16,4 @@ for d in folders:
     circle=ET.fromstring(frame).find('.//{*}clipPath/{*}circle')
     assert circle.attrib==dict(cx='512',cy='512',r='470')
     print(d.name,'OK')
-assert len(frames)==4
+assert len(frames)==5

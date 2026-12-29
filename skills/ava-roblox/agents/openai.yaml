@@ -1,0 +1,4 @@
+interface:
+  display_name: "AVA Roblox Mini"
+  short_description: "Figur chibi kotak dengan aksesori dan stiker ekspresi"
+  default_prompt: "Gunakan $ava-roblox untuk membuat AVA dari foto ini."

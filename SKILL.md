@@ -1,6 +1,6 @@
 ---
 name: soft-chibi
-description: Pilih satu dari empat gaya AVA ketika pengguna meminta /soft-chibi atau membandingkan beberapa gaya avatar.
+description: Pilih satu dari lima gaya AVA ketika pengguna meminta /soft-chibi atau membandingkan beberapa gaya avatar.
 ---
 
 # AVA
@@ -11,5 +11,6 @@ Baca SKILL.md dari subfolder skills yang sesuai lalu ikuti semua langkahnya. Res
 2. ava-pastel untuk Pastel Ribbon atau pita dan renda.
 3. ava-story untuk Storybook atau adegan mini.
 4. ava-crayon untuk Crayon Garden atau tekstur pensil.
+5. ava-roblox untuk Roblox Mini, figur kotak seluruh badan atau avatar game.
 
-Terima nomor, nama atau perintah gaya. Jika diminta semua, gunakan foto asli yang sama untuk empat file berbeda. Jangan menggabungkan empat gaya dalam satu avatar.
+Terima nomor, nama atau perintah gaya. Jika diminta semua, gunakan foto asli yang sama untuk lima file berbeda. Jangan menggabungkan lima gaya dalam satu avatar.

@@ -1,6 +1,6 @@
 # AVA · Soft Chibi
 
-Empat skill mandiri untuk foto profil. Semua memakai lingkaran yang sama. Ukuran kepala dihitung dari rambut terluar terhadap diameter lingkaran, bukan lebar wajah saja.
+Lima skill mandiri untuk foto profil. Gaya 1–4 memakai lingkaran. Roblox Mini menampilkan figur utuh dengan latar putih, transparan atau lingkaran. Ukuran kepala dihitung dari rambut terluar terhadap diameter lingkaran, bukan lebar wajah saja.
 
 | No. | Skill | Gaya | Lebar kepala |
 | --- | --- | --- | --- |
@@ -8,12 +8,15 @@ Empat skill mandiri untuk foto profil. Semua memakai lingkaran yang sama. Ukuran
 | 2 | [`/ava-pastel`](skills/ava-pastel/SKILL.md) | Pastel Ribbon · AVA pastel dengan pita, renda dan satu benda pendamping | 57–64% |
 | 3 | [`/ava-story`](skills/ava-story/SKILL.md) | Storybook · AVA bertema aktivitas dengan benda dan latar mini | 54–61% |
 | 4 | [`/ava-crayon`](skills/ava-crayon/SKILL.md) | Crayon Garden · AVA dengan tekstur pensil warna dan bunga cerah | 60–67% |
+| 5 | [`/ava-roblox`](skills/ava-roblox/SKILL.md) | Roblox Mini · Figur kotak, ikon aksesori dan stiker ekspresi | 42–48% kanvas |
 
 ## Claude
 
+[ava-roblox.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-roblox.zip)
+
 [ava-chibi.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-chibi.zip) · [ava-pastel.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-pastel.zip) · [ava-story.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-story.zip) · [ava-crayon.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-crayon.zip)
 
-Pilih satu ZIP mandiri atau pasang empat ZIP secara terpisah lewat menu Skills. Untuk membuat ZIP dari salinan repo, jalankan `python3 scripts/package.py`. Folder dist berisi empat arsip. Setiap ZIP memuat satu folder bernama sesuai skill, lengkap dengan SKILL.md, templat dan skrip. Aktifkan pembuatan file untuk ekspor PNG. Lampirkan foto dan sebut nama gaya atau gunakan perintah yang tersedia. Contoh perintah ada di [EXAMPLES.md](EXAMPLES.md).
+Pilih satu ZIP mandiri atau pasang lima ZIP secara terpisah lewat menu Skills. Untuk membuat ZIP dari salinan repo, jalankan `python3 scripts/package.py`. Folder dist berisi lima arsip. Setiap ZIP memuat satu folder bernama sesuai skill, lengkap dengan SKILL.md, templat dan skrip. Aktifkan pembuatan file untuk ekspor PNG. Lampirkan foto dan sebut nama gaya atau gunakan perintah yang tersedia. Contoh perintah ada di [EXAMPLES.md](EXAMPLES.md).
 
 ## Agen lain
 
@@ -22,3 +25,4 @@ Salin folder pilihan dari skills ke .claude/skills atau .agents/skills sesuai ag
 ## Pemeriksaan
 
 Jalankan `python3 scripts/check.py`. Ekspor SVG memerlukan CairoSVG, rsvg-convert, Inkscape atau ImageMagick. Uji siluet PNG memerlukan Pillow. Templat menyediakan latar dan aksen, agen menggambar wajah dari foto. Foto pribadi tidak diperlukan untuk uji templat.
+
