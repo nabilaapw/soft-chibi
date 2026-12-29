@@ -32,3 +32,10 @@ for instructions in (skill, read("PROMPT.md")):
     for phrase in ("exact expression", "cuff, wrist and palm", "phone grip", "render again and inspect", "satin highlights"):
         check(phrase in instructions, "Missing drawing guidance " + phrase)
 print("OK: pose and review instructions")
+from xml.etree import ElementTree as ET
+template = ET.parse(root/"assets/frame.svg")
+clip = template.find(".//{*}clipPath/{*}circle")
+check(clip is not None and [clip.get(k) for k in ("cx","cy","r")]==["512","512","470"], "Invalid badge circle")
+for path in ("assets/hoodie.png","assets/knit.png","scripts/check_circle.py","scripts/circle.sh"):
+    check(path in skill, "Missing instruction "+path)
+print("OK: circle geometry and reference routing")

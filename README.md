@@ -4,7 +4,20 @@ Skill untuk mengubah foto menjadi avatar pastel dengan garis halus dan latar lua
 
 [Skill utama](SKILL.md) · [Prompt siap salin](PROMPT.md) · [Contoh](EXAMPLES.md) · [Unduh ZIP](https://github.com/proudigy/soft-chibi/archive/refs/heads/main.zip)
 
-<img src="assets/style-v3.png" width="300" alt="Acuan versi ketiga dengan pipi merah muda dan sapuan rambut halus">
+## Gaya rajutan lembut
+
+Acuan opsional di folder assets adalah hoodie.png untuk pose dan genggaman serta knit.png untuk rambut, rajutan dan perhiasan. Bila tersedia, skill membacanya sebelum menggambar. Jika tidak, panduan gaya dan acuan wajah lama tetap tersedia. Untuk chat manual, lampirkan foto lebih dahulu, kemudian acuan yang paling relevan.
+
+### Lingkaran presisi
+
+[Templat SVG](assets/frame.svg) menyediakan tiga lapisan di dalam lingkaran berjari-jari 470. Isi lapisan sebelum ekspor. Untuk PNG tunggal dengan bagian luar transparan, gunakan ImageMagick 7 untuk merapikan tepi. Perintah kedua memeriksa siluet dengan Pillow, termasuk transparansi di luar lingkaran dan margin 42 piksel.
+
+```sh
+sh scripts/circle.sh input.png avatar.png
+python3 scripts/check_circle.py avatar.png
+```
+
+Skrip menambahkan dasar krem di dalam lingkaran. Atur warna melalui variabel RIM_COLOR. Simpan sumber asli. Untuk SVG dari templat, langsung jalankan ekspor SVG dan pemeriksaan PNG tanpa menambahkan dasar lagi.
 
 ## Bingkai otomatis
 
@@ -32,7 +45,7 @@ Buka sesi baru, lampirkan foto, lalu minta “Gunakan soft-chibi untuk membuat a
 
 ## ChatGPT, Claude, Gemini dan agen lain lewat chat
 
-Lampirkan foto sebagai gambar pertama, lalu [acuan versi ketiga](assets/style-v3.png) sebagai gambar kedua. Tempel isi [PROMPT.md](PROMPT.md) ke chat. Cara ini tidak memerlukan pemasangan skill. Gunakan layanan yang bisa membaca dua gambar dan membuat ilustrasi. Jika agen mengirim kode SVG, simpan isi blok sebagai avatar.svg dan buka di browser.
+Lampirkan foto sebagai gambar pertama, lalu acuan hoodie atau knit sebagai gambar kedua jika tersedia, atau [acuan wajah](assets/style-v3.png). Tempel isi [PROMPT.md](PROMPT.md) ke chat. Cara ini tidak memerlukan pemasangan skill. Gunakan layanan yang bisa membaca dua gambar dan membuat ilustrasi. Jika agen mengirim kode SVG, simpan isi blok sebagai avatar.svg dan buka di browser.
 
 Untuk menjaga gaya saat mengganti foto, selalu mulai dari acuan yang sama. Model yang berbeda bisa menghasilkan detail berbeda. Jalur di atas mengikuti format pemasangan agen dan belum diuji langsung di semua aplikasi.
 
