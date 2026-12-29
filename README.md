@@ -1,28 +1,87 @@
 # AVA · Soft Chibi
 
-Lima skill mandiri untuk foto profil. Gaya 1–4 memakai lingkaran. Roblox Mini menampilkan figur utuh dengan latar putih, transparan atau lingkaran. Ukuran kepala dihitung dari rambut terluar terhadap diameter lingkaran, bukan lebar wajah saja.
+Ubah fotomu jadi avatar untuk foto profil. Kamu bisa memilih satu dari lima gaya, mulai dari chibi bermata bintang sampai karakter Roblox berukuran mini.
 
-| No. | Skill | Gaya | Lebar kepala |
+## Cara pakai
+
+**Baru pertama kali mencoba?** Mulai dengan Chibi Pop. Unduh ZIP di tabel, [pasang di Claude](#pasang-di-claude), lalu kirim foto bersama perintah `/ava-chibi`. Kalau kamu ingin mencoba tanpa memasang skill, [gunakan panduan untuk chat biasa](#pakai-tanpa-memasang-skill).
+
+### Pilih gaya
+
+| Gaya | Cocok kalau kamu suka… | Perintah | Unduh |
 | --- | --- | --- | --- |
-| 1 | [`/ava-chibi`](skills/ava-chibi/SKILL.md) | Chibi Pop · Potret chibi dengan mata berbintang dan bingkai ringan | 68–74% |
-| 2 | [`/ava-pastel`](skills/ava-pastel/SKILL.md) | Pastel Ribbon · AVA pastel dengan pita, renda dan satu benda pendamping | 57–64% |
-| 3 | [`/ava-story`](skills/ava-story/SKILL.md) | Storybook · AVA bertema aktivitas dengan benda dan latar mini | 54–61% |
-| 4 | [`/ava-crayon`](skills/ava-crayon/SKILL.md) | Crayon Garden · AVA dengan tekstur pensil warna dan bunga cerah | 60–67% |
-| 5 | [`/ava-roblox`](skills/ava-roblox/SKILL.md) | Roblox Mini · Figur kotak, ikon aksesori dan stiker ekspresi | 42–48% kanvas |
+| 1. [Chibi Pop](skills/ava-chibi/SKILL.md) | Mata berbintang dan bingkai tipis | `/ava-chibi` | [ava-chibi.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-chibi.zip) |
+| 2. [Pastel Ribbon](skills/ava-pastel/SKILL.md) | Warna pastel, pita, dan renda | `/ava-pastel` | [ava-pastel.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-pastel.zip) |
+| 3. [Storybook](skills/ava-story/SKILL.md) | Suasana seperti ilustrasi buku cerita | `/ava-story` | [ava-story.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-story.zip) |
+| 4. [Crayon Garden](skills/ava-crayon/SKILL.md) | Tekstur pensil warna dan bunga cerah | `/ava-crayon` | [ava-crayon.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-crayon.zip) |
+| 5. [Roblox Mini](skills/ava-roblox/SKILL.md) | Karakter seluruh badan, ikon aksesori, dan stiker ekspresi | `/ava-roblox` | [ava-roblox.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-roblox.zip) |
 
-## Claude
+Empat gaya pertama memakai bingkai lingkaran. Untuk Roblox Mini, kamu bisa memilih latar putih, latar transparan, atau bingkai lingkaran.
 
-[ava-roblox.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-roblox.zip)
+### Pasang di Claude
 
-[ava-chibi.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-chibi.zip) · [ava-pastel.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-pastel.zip) · [ava-story.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-story.zip) · [ava-crayon.zip](https://github.com/proudigy/soft-chibi/raw/refs/heads/main/dist/ava-crayon.zip)
+1. Unduh ZIP untuk gaya pilihanmu. Biarkan file tetap dalam format ZIP.
+2. Buka [Plugins di Claude](https://claude.ai/plugins), pilih **Add**, lalu **Upload plugin**.
+3. Unggah ZIP tadi. Cek apakah skill sudah muncul di **Your plugins** dan aktif.
+4. Kalau kamu ingin memakai beberapa gaya, unggah ZIP masing-masing satu per satu.
 
-Pilih satu ZIP mandiri atau pasang lima ZIP secara terpisah lewat menu Skills. Untuk membuat ZIP dari salinan repo, jalankan `python3 scripts/package.py`. Folder dist berisi lima arsip. Setiap ZIP memuat satu folder bernama sesuai skill, lengkap dengan SKILL.md, templat dan skrip. Aktifkan pembuatan file untuk ekspor PNG. Lampirkan foto dan sebut nama gaya atau gunakan perintah yang tersedia. Contoh perintah ada di [EXAMPLES.md](EXAMPLES.md).
+**Kalau yang muncul di menu samping adalah Customize**, buka **Customize → Skills → + → Create skill → Upload a skill**, lalu pilih ZIP yang sama.
 
-## Agen lain
+[Lihat panduan resmi Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
-Salin folder pilihan dari skills ke .claude/skills atau .agents/skills sesuai agen. Jika memakai skill induk soft-chibi, pertahankan seluruh folder skills dan pilih dengan nomor. Untuk chat biasa salin [PROMPT.md](PROMPT.md). Hasil bergantung pada model gambar. Jalur SVG membuat ilustrasi vektor dan bisa berbeda tekstur.
+### Buat avatar pertamamu
 
-## Pemeriksaan
+Buka percakapan baru dan lampirkan foto yang wajahnya terlihat jelas. Ketik `/` lalu pilih skill yang sudah kamu pasang. Kamu juga bisa langsung menyebut nama gayanya dalam pesan.
 
-Jalankan `python3 scripts/check.py`. Ekspor SVG memerlukan CairoSVG, rsvg-convert, Inkscape atau ImageMagick. Uji siluet PNG memerlukan Pillow. Templat menyediakan latar dan aksen, agen menggambar wajah dari foto. Foto pribadi tidak diperlukan untuk uji templat.
+Misalnya, kalau kamu sudah memasang Chibi Pop, coba kirim pesan ini bersama fotomu.
 
+> /ava-chibi Pertahankan kacamata dan senyumku. Pakai latar biru muda, tanpa tulisan.
+
+Kalau mau mengubah satu bagian saja, lanjutkan di percakapan yang sama.
+
+> Wajah dan rambutnya sudah pas. Tolong kecilkan hiasan di kiri supaya tidak menutupi pipi.
+
+### Contoh untuk gaya lain
+
+- `/ava-pastel` Pakai pita ungu muda dan tulis “Naya” di bawah dagu.
+- `/ava-story` Buat aku sedang membaca di taman. Tambahkan buku kecil dan bunga di tepi bingkai.
+- `/ava-crayon` Pakai bunga biru dan jingga. Biarkan mataku terpejam seperti di foto.
+- `/ava-roblox` Ikuti warna bajuku. Tambahkan stiker wajah tertawa di kanan dan buat latarnya transparan.
+
+### Pakai tanpa memasang skill
+
+1. Buka [PROMPT.md](PROMPT.md) dan salin seluruh isinya.
+2. Lampirkan foto di aplikasi AI yang bisa membaca gambar, lalu tempel teks tadi.
+3. Tambahkan pilihanmu di akhir pesan. Misalnya, “Pakai gaya nomor 3, Storybook. Aku ingin suasana kafe saat hujan.”
+
+### Kalau hasilnya belum sesuai
+
+| Kendala | Yang bisa kamu coba |
+| --- | --- |
+| Perintah tidak muncul | Periksa apakah skill sudah aktif. Buka percakapan baru dan sebutkan nama gayanya. |
+| Bingung memilih nomor atau perintah | Kalau kamu memasang satu ZIP, gunakan perintah di tabel. Kalau kamu memasang skill induk dari repo, gunakan `/soft-chibi 3` untuk Storybook. |
+| Hanya mendapat kode SVG | Minta AI membuat file SVG yang bisa diunduh. Kalau aplikasi hanya mendukung teks, simpan isi blok kode sebagai `avatar.svg` lalu buka di peramban. |
+| Ingin file PNG | Aktifkan fitur pembuatan file dan eksekusi kode jika tersedia, lalu minta AI mengekspor avatar ke PNG. |
+
+Hasil gambar bisa berbeda antar aplikasi. Jika alat pembuat gambar tidak tersedia, skill akan meminta AI menggambar ulang dalam format SVG. Teksturnya bisa lebih sederhana.
+
+## Untuk pengguna Claude Code dan agen lain
+
+Salin folder gaya pilihanmu dari [skills](skills) ke folder skill proyek. Misalnya, untuk Chibi Pop, pastikan file utamanya berada di `.claude/skills/ava-chibi/SKILL.md` atau `.agents/skills/ava-chibi/SKILL.md`, sesuai aplikasi yang kamu gunakan. Sertakan juga folder aset dan skripnya.
+
+Kalau kamu ingin memakai [skill induk](SKILL.md), simpan seluruh isi repo dalam folder `soft-chibi` agar kelima gaya bisa ditemukan. Lihat [contoh perintah](EXAMPLES.md).
+
+## Periksa dan buat paket ZIP
+
+Dari folder utama repo, jalankan perintah berikut.
+
+```sh
+python3 scripts/check.py
+python3 scripts/package.py
+```
+
+Perintah pertama memeriksa struktur kelima skill dan ukuran lingkaran pada templat. Perintah kedua membuat lima ZIP di folder [dist](dist). Untuk mengekspor SVG ke PNG, gunakan CairoSVG, rsvg-convert, Inkscape, atau ImageMagick. Pemeriksaan bentuk lingkaran pada PNG membutuhkan Pillow.
+
+## Panduan ukuran
+
+Untuk gaya lingkaran, ukur lebar kepala dari sisi terluar rambut terhadap diameter bingkai. Chibi Pop memakai 68–74%, Pastel Ribbon 57–64%, Storybook 54–61%, dan Crayon Garden 60–67%. Untuk Roblox Mini, lebar kepala sekitar 42–48% dari lebar kanvas.
