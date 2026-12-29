@@ -1,4 +1,4 @@
 interface:
   display_name: "Soft Chibi"
   short_description: "Ubah foto menjadi avatar pastel dengan garis halus"
-  default_prompt: "Gunakan $soft-chibi untuk mengubah foto terlampir menjadi avatar PNG bergaya rajutan lembut dengan bingkai lingkaran presisi."
+  default_prompt: "Gunakan $soft-chibi untuk mengubah foto terlampir menjadi avatar PNG close-up wajah dengan bingkai lingkaran presisi."

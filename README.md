@@ -6,7 +6,7 @@ Skill untuk mengubah foto menjadi avatar pastel dengan garis halus dan latar lua
 
 ## Gaya rajutan lembut
 
-Acuan opsional di folder assets adalah hoodie.png untuk pose dan genggaman serta knit.png untuk rambut, rajutan dan perhiasan. Bila tersedia, skill membacanya sebelum menggambar. Jika tidak, panduan gaya dan acuan wajah lama tetap tersedia. Untuk chat manual, lampirkan foto lebih dahulu, kemudian acuan yang paling relevan.
+Mode standar menampilkan wajah dari rambut sampai dagu. Kepala mengisi 88–92% diameter lingkaran. Tangan, ponsel dan badan hanya ikut jika diminta.
 
 ### Lingkaran presisi
 
@@ -21,7 +21,7 @@ Skrip menambahkan dasar krem di dalam lingkaran. Atur warna melalui variabel RIM
 
 ## Bingkai otomatis
 
-Kirim foto dengan `/soft-chibi`. Agen memilih motif dari latar, aktivitas, benda atau pakaian dan menyesuaikan warnanya dengan foto. Latar polos tetap mendapat dekorasi. Tambahkan “tanpa ornamen” untuk hasil polos atau “ubah bingkainya saja” untuk revisi lokal. Lihat [contoh tema](EXAMPLES.md).
+Kirim foto dengan `/soft-chibi`. Warna bingkai mengikuti foto. Jahitan tipis hanya muncul di ruang kosong. Untuk pose lengkap tulis “sertakan tangan dan HP”.
 
 ## Claude langsung dari chat
 

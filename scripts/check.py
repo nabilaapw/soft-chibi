@@ -39,3 +39,6 @@ check(clip is not None and [clip.get(k) for k in ("cx","cy","r")]==["512","512",
 for path in ("assets/hoodie.png","assets/knit.png","scripts/check_circle.py","scripts/circle.sh"):
     check(path in skill, "Missing instruction "+path)
 print("OK: circle geometry and reference routing")
+
+for instructions in (skill, read("PROMPT.md")):
+    check("88–92%" in instructions and "54–60%" not in instructions and "48 × 48" in instructions, "AVA composition")
