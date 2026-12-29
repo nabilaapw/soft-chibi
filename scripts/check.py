@@ -23,3 +23,8 @@ print("OK: metadata, links, prompt and reference", w, h)
 check("scripts/export_png.py" in skill and "avatar.svg" in skill, "Missing direct SVG fallback")
 check("berikan prompt yang sudah diisi" not in skill, "Prompt-only fallback")
 compile(read("scripts/export_png.py"),"export_png.py","exec")
+
+for instructions in (skill, read("PROMPT.md")):
+    check("themed border" in instructions and "plain pale mint disk" not in instructions, "Missing automatic frame")
+check("frame-front" in skill and "frame-back" in skill, "Missing SVG layers")
+print("OK: automatic frame instructions")

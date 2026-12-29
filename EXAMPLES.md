@@ -25,3 +25,16 @@ Sertakan hasil sebelumnya sebagai bahan revisi. Tetap gunakan style-v3.png sebag
 > Buat satu avatar terpisah untuk setiap foto. Samakan ukuran kepala, kelembutan garis, dan warna latar lavender.
 
 Bandingkan hasil berdampingan pada ukuran 128 piksel. Jika hasil makin berbeda, mulai lagi dari foto sumber dan acuan asli.
+
+## Bingkai otomatis
+
+Cukup kirim foto dan `/soft-chibi`. Pilihan berikut menggambarkan cara membaca foto, bukan daftar tema wajib.
+
+| Petunjuk foto | Motif dan penempatan |
+| --- | --- |
+| Selfie cermin, hoodie abu, ponsel di kanan | Lengkung tali hoodie di kiri bawah, sudut fokus membulat di kiri atas, kilau pantulan kecil di kanan atas. Gunakan krem, abu mutiara dan grafit. Kosongkan sisi ponsel. |
+| Pantai saat senja | Kerang di bawah, buih kecil dan lengkung ombak di sisi lain dengan warna persik dan biru. |
+| Kopi di kafe | Biji kopi di sudut bawah, uap melengkung dan daun latte art di atas. |
+| Potret formal berdinding polos | Lengkung mengikuti bentuk lapel, aksen jahitan dan kancing kecil senada jas. |
+| Bingkai asli berisi bunga | Pertahankan jenis bunga dan bentuk daun, sederhanakan mengikuti tepi. |
+| Permintaan tanpa ornamen | Lewati dekorasi meski ada tema yang jelas. |

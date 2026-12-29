@@ -6,6 +6,10 @@ Skill untuk mengubah foto menjadi avatar pastel dengan garis halus dan latar lua
 
 <img src="assets/style-v3.png" width="300" alt="Acuan versi ketiga dengan pipi merah muda dan sapuan rambut halus">
 
+## Bingkai otomatis
+
+Kirim foto dengan `/soft-chibi`. Agen memilih motif dari latar, aktivitas, benda atau pakaian dan menyesuaikan warnanya dengan foto. Latar polos tetap mendapat dekorasi. Tambahkan “tanpa ornamen” untuk hasil polos atau “ubah bingkainya saja” untuk revisi lokal. Lihat [contoh tema](EXAMPLES.md).
+
 ## Claude langsung dari chat
 
 Unggah ZIP berisi folder soft-chibi lewat menu Skills di Claude. Jika pernah memasang versi lama, perbarui atau ganti salinannya dan pastikan hanya versi terbaru yang aktif. Aktifkan eksekusi kode dan pembuatan file jika tersedia. Buka chat baru, lampirkan foto lalu kirim `/soft-chibi`.
