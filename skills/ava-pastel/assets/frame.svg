@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<clipPath id="badge"><circle cx="512" cy="512" r="470"/></clipPath>
+<radialGradient id="cloth"><stop offset="0" stop-color="#fff5f6"/><stop offset="1" stop-color="#f5b6cf"/></radialGradient>
+</defs>
+<g clip-path="url(#badge)">
+<rect width="1024" height="1024" fill="url(#cloth)"/>
+<g id="frame-back"/>
+<g id="portrait"/>
+<g id="frame-front"><path d="M512 122Q388 35 402 146Q420 192 512 142Q604 192 622 146Q636 35 512 122Z" fill="#ea90b5"/><circle cx="512" cy="131" r="20" fill="#ffdaea"/><path d="M135 354Q180 350 140 400Q180 420 125 452Q172 480 118 504" fill="none" stroke="white" stroke-width="9" stroke-linecap="round"/></g></g></svg>

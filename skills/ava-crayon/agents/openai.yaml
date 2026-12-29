@@ -1,0 +1,4 @@
+interface:
+  display_name: "AVA Crayon Garden"
+  short_description: "AVA dengan tekstur pensil warna dan bunga cerah"
+  default_prompt: "Gunakan $ava-crayon untuk membuat AVA dari foto ini."

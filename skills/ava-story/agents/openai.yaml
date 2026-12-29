@@ -1,0 +1,4 @@
+interface:
+  display_name: "AVA Storybook"
+  short_description: "AVA bertema aktivitas dengan benda dan latar mini"
+  default_prompt: "Gunakan $ava-story untuk membuat AVA dari foto ini."

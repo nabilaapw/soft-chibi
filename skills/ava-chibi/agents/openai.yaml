@@ -1,0 +1,4 @@
+interface:
+  display_name: "AVA Chibi Pop"
+  short_description: "Potret chibi dengan mata berbintang dan bingkai ringan"
+  default_prompt: "Gunakan $ava-chibi untuk membuat AVA dari foto ini."

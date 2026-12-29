@@ -1,0 +1,4 @@
+interface:
+  display_name: "AVA Pastel Ribbon"
+  short_description: "AVA pastel dengan pita, renda dan satu benda pendamping"
+  default_prompt: "Gunakan $ava-pastel untuk membuat AVA dari foto ini."

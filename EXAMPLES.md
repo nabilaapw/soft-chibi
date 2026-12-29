@@ -1,7 +1,7 @@
-# Contoh AVA
+# Contoh permintaan dengan foto
 
-- `/soft-chibi` dengan selfie menghasilkan wajah dekat tanpa ponsel.
-- `/soft-chibi tanpa ornamen` menampilkan wajah dengan latar polos.
-- `/soft-chibi sertakan pose tangan dan HP` mempertahankan genggaman.
-
-Lihat hasil pada 48 piksel. Pastikan ekspresi terbaca dan tidak ada hiasan yang menutupi wajah.
+- /ava-chibi Pertahankan senyum dan bentuk kacamataku.
+- /ava-pastel Gunakan pita ungu muda dan nama Naya.
+- /ava-story Buat suasana membaca di taman.
+- /ava-crayon Pakai bunga biru dan jingga tanpa teks.
+- /soft-chibi 3 untuk memilih Storybook dari skill induk.
