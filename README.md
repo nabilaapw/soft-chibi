@@ -74,3 +74,7 @@ Dari folder soft-chibi, jalankan `python3 scripts/check.py` dengan Python 3. Pem
 ## Privasi dan kontribusi
 
 Foto yang dilampirkan ke agen diproses sesuai pengaturan layanan tersebut. Hindari menaruh foto pribadi di repo, issue atau pull request. Saat melaporkan masalah, sertakan nama agen, model, instruksi dan gejalanya. Jika mengubah gaya, jelaskan alasannya dan periksa kembali contoh uji sebelum mengajukan perubahan.
+
+## Pose, ekspresi, dan pemeriksaan visual
+
+Ekspresi mengikuti foto asli, termasuk arah pandang dan posisi bibir. Skill mengarahkan agen untuk mempertahankan sambungan lengan dan genggaman serta mengoreksi bagian yang bermasalah sebelum mengirim gambar. Pemeriksaan visual membutuhkan agen yang bisa melihat kembali hasil render. Skrip pemeriksaan paket hanya menguji berkas dan keberadaan instruksi. Lihat [contoh uji pose](EXAMPLES.md).

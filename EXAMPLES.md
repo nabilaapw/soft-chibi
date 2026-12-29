@@ -38,3 +38,14 @@ Cukup kirim foto dan `/soft-chibi`. Pilihan berikut menggambarkan cara membaca f
 | Potret formal berdinding polos | Lengkung mengikuti bentuk lapel, aksen jahitan dan kancing kecil senada jas. |
 | Bingkai asli berisi bunga | Pertahankan jenis bunga dan bentuk daun, sederhanakan mengikuti tepi. |
 | Permintaan tanpa ornamen | Lewati dekorasi meski ada tema yang jelas. |
+
+## Uji pose dan ekspresi
+
+| Masukan | Periksa pada hasil render |
+| --- | --- |
+| Selfie cermin memakai hoodie, mata setengah terbuka | Lengan tersambung ke pergelangan di dalam manset. Jari menekuk di tepi HP. Tatapan dan sudut bibir tetap seperti foto. |
+| Pose V | Telunjuk dan jari tengah terangkat dari telapak yang sama. Pertahankan posisi ibu jari dan dua jari terlipat sesuai foto. |
+| Tangan di balik cangkir | Bagian yang tertutup tetap tersembunyi. Periksa sambungan telapak di sisi gagang. |
+| Potret tanpa tangan, ekspresi datar | Tidak ada tangan tambahan, mulut tidak berubah menjadi senyum. |
+
+Perbesar bagian yang bermasalah. Untuk tangan terputus, gambar ulang satu rangkaian dari manset hingga titik kontak dengan benda. Render ulang lalu bandingkan lagi dengan foto pada ukuran penuh dan ukuran avatar.

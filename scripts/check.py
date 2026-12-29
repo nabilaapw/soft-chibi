@@ -28,3 +28,7 @@ for instructions in (skill, read("PROMPT.md")):
     check("themed border" in instructions and "plain pale mint disk" not in instructions, "Missing automatic frame")
 check("frame-front" in skill and "frame-back" in skill, "Missing SVG layers")
 print("OK: automatic frame instructions")
+for instructions in (skill, read("PROMPT.md")):
+    for phrase in ("exact expression", "cuff, wrist and palm", "phone grip", "render again and inspect", "satin highlights"):
+        check(phrase in instructions, "Missing drawing guidance " + phrase)
+print("OK: pose and review instructions")
